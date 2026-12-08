@@ -29,4 +29,4 @@ Gemini → 个性化智能服务（Personal Intelligence）→ 给 Gemini 的指
 
 仓库内附有原始人格提示词、分段测试版本及最终成功保存的七模块版本，有需要可以自行参考。保存成功不代表已经验证实际聊天效果。
 
-Keywords: Gemini Memory, Personal Intelligence, Instructions for Gemini, Custom Instructions, Saved Info, Persona Import, Gemini 无法保存此信息，gemini、google-gemini、persona、prompt-engineering、custom-instructions。
+Keywords: Gemini Memory, Personal Intelligence, Instructions for Gemini, Custom Instructions, Saved Info, Persona Import, Gemini 无法保存此信息，gemini, google-gemini, persona, prompt-engineering, custom-instructions。

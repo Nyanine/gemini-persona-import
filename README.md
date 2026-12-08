@@ -7,8 +7,8 @@
 ## 导入位置
 
 Gemini → 个性化智能服务（Personal Intelligence）→ 给 Gemini 的指令（Instructions for Gemini）。
-<img width="1280" height="2449" alt="74bf0733bdf31404353f8fc0782aa5bf" src="https://github.com/user-attachments/assets/ee25f397-308c-4792-af99-6de49bb1811a" /><img width="1280" height="3990" alt="866da8d882a1384630e34f16e3002de0" src="https://github.com/user-attachments/assets/08c4aa68-a920-460e-892e-a40078cee8e0" />
-<img width="1280" height="2463" alt="8af2a913d979395bc5fb015ee493df02" src="https://github.com/user-attachments/assets/8363c878-bcea-44b0-bda0-e1102b0b12f6" />
+<img width="1200" height="650" alt="8a8ab7963ea0f18f8d5cf917b15148f6" src="https://github.com/user-attachments/assets/a9dc2417-7e61-477d-88df-cd745c314287" />
+
 
 ## 实测发现
 
